@@ -1,0 +1,481 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.part1 .one{
+    display:  flex;
+    justify-content: space-evenly;
+    color: white;
+}
+.part1 .one .list{
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+    margin-top: 10px;
+    
+}
+.part1 .one .list li a{
+    text-decoration: none;
+    color: white;
+
+}
+.part1 .one .list li a:hover{
+    background-color: red;
+    padding: 8px;
+    border-radius: 50%;
+    box-shadow: rgb(211, 62, 62) 4px 4px 4px 4px ;
+     transition: all 0.3s ease;
+
+}
+.part1 .one h1 span{
+    color: yellow;
+}
+.part1 .one .btn1{
+    border: none;
+    background-color: rgba(57, 123, 255, 0.689);
+    width: 100px;
+    border-radius: 4px;
+    color: white;
+    margin-top: 10px;
+} 
+.part1 .two{
+    margin-left: 180px;
+    margin-top: 160px;
+  
+}
+.part1 .two button{
+    margin-top: 20px;
+}
+.part1 .two h1{
+    font-size: 50px;
+    color: white;
+}
+.part1 .two p{
+    color: white;
+}
+.part1 .two .btn2{
+    border: none;
+     background-color: rgba(57, 123, 255, 0.689);
+     padding: 4px;
+     width: 100px;
+     border-radius: 4px;
+     color: black;
+
+}
+.part1 .two .btn3{
+    border: none;
+     background-color:white;
+     padding: 4px;
+     width: 100px;
+     border-radius: 4px;
+     color: black;
+
+}
+.part1{
+    background-image: url(images/student.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100%;
+    height: 520px;
+}
+.part1 .three{
+    margin-top: 135px;
+    margin-left: 230px;
+    background-color: orange;
+    width: 700px;
+    padding-left: 300px;
+    padding: 40px;
+    border-radius: 2px;
+}
+.part1 .three input{
+    padding: 7px;
+    width:500px;
+    border-radius: 4px;
+    border: none;
+}
+.part1 .three .btn4{
+    padding: 4px;
+    width: 110px;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    background-color: rgb(32, 32, 80);
+}
+.part1 .three h1{
+   margin-left: 20px;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-bottom: 10px;
+}
+.part2 .one{
+    margin-top: 170px;
+    text-align: center;
+    color: white;
+}
+.part2 .one h1{
+    font-size: 50px;
+    color: white;
+
+}
+
+main{
+    background-color: rgb(32, 32, 80);
+    width: 100%;
+    height: 900px;
+}
+.part3{
+    display:  flex;
+    justify-content: space-evenly;
+    margin-top: 45px;
+    text-align: center;
+}
+.part3 .kow{
+    background-color: rgb(139, 83, 192);
+    padding: 20px;
+    height: 130px;
+    width: 230px;
+    border-radius: 10px;
+    color: white;
+}
+.part3  h3{
+    font-size: 30px;
+}
+.part3 .labo{
+     background-color: rgba(57, 123, 255, 0.689);
+    padding: 20px;
+    height: 130px;
+    width: 230px;
+    border-radius: 10px;
+    color: white;
+}
+.part3 .sadax{
+    background-color: rgb(208, 60, 60);
+    padding: 20px;
+    height: 130px;
+    width: 230px;
+    border-radius: 10px;
+    color: white;
+}
+.last{
+    margin-top: 100px;
+    text-align: center;
+}
+.last h2{
+    font-size: 50px;
+    font-family: serif;
+}
+.part5{
+    display:  flex;
+    justify-content: space-evenly;
+    margin-top: 45px;
+    text-align: center;
+}
+.part6{
+    display:  flex;
+    justify-content: space-evenly;
+    margin-top: 45px;
+    text-align: center;
+}
+.part5  h3{
+    font-size: 30px;
+color: green;}
+.part5 .kow{
+  background-color: #F5F5F5;
+  
+    box-shadow: rgb(243, 243, 243) 2px 2px 2px 2px ;
+    padding: 10px;
+    height: 130px;
+    width: 230px;
+    border-radius: 8px;
+     transition: all 0.3s ease;
+   
+}
+.part5 .labo{
+ background-color: #F5F5F5;
+   
+    box-shadow: rgb(243, 243, 243) 2px 2px 2px 2px ;
+    padding: 10px;
+    height: 130px;
+    width: 230px;
+    border-radius: 8px;
+     transition: all 0.3s ease;
+   
+}
+.part5 .sadax{
+ background-color: #F5F5F5;
+
+    box-shadow: rgb(243, 243, 243) 2px 2px 2px 2px ;
+    padding: 10px;
+    height: 130px;
+    width: 230px;
+    border-radius: 8px;
+     transition: all 0.3s ease;
+   
+}
+.part5 .kow:hover{
+
+     background-color: rgba(57, 123, 255, 0.689);
+     color: white;
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    
+
+}
+.part5 .labo:hover{
+    
+     background-color: rgba(57, 123, 255, 0.689);
+     color: white;
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    
+
+}
+.part5 .sadax:hover{
+   
+     background-color: rgba(57, 123, 255, 0.689);
+     color: white;
+     transform: translateY(-5px);
+     box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    
+
+}
+
+/* qeybta danbe */
+.part6  h3{
+    font-size: 30px;
+color: green;}
+.part6 .kow{
+  background-color: #F5F5F5;
+    box-shadow: rgb(243, 243, 243) 2px 2px 2px 2px ;
+    padding: 10px;
+    height: 130px;
+    width: 230px;
+    border-radius: 8px;
+     transition: all 0.3s ease;
+   
+}
+.part6 .labo{
+  background-color: #F5F5F5;
+    box-shadow: rgb(243, 243, 243) 2px 2px 2px 2px ;
+    padding: 10px;
+    height: 130px;
+    width: 230px;
+    border-radius: 8px;
+     transition: all 0.3s ease;
+   
+}
+.part6 .sadax{
+  background-color: #F5F5F5;
+    box-shadow: rgb(243, 243, 243) 2px 2px 2px 2px ;
+    padding: 10px;
+    height: 130px;
+    width: 230px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+   
+}
+.part6 .kow:hover{
+    margin-bottom: 10px;
+     background-color: rgb(208, 60, 60);
+     color: white;
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    
+
+}
+.part6 .labo:hover{
+    margin-bottom: 10px;
+   background-color: rgb(208, 60, 60);
+     color: white;
+     transform: translateY(-5px);
+     box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    
+
+}
+.part6 .sadax:hover{
+    margin-bottom: 10px;
+   background-color: rgb(208, 60, 60);
+     color: white;
+     transform: translateY(-5px);
+     box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+     
+
+}
+footer{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+  background-color: #111827;
+    padding: 50px ;
+    width: 100%;
+    height: 200px;
+    padding-top: 80px;
+    color: white;
+    font-size: 50px'
+    ;
+}
+footer a{
+    text-decoration: none;
+    color: white;
+}
+footer ul{
+    list-style-type: none;
+}
+.menu{
+    margin-top: 20px;
+}
+@media (max-width: 480px){
+    .part1 .one .list{
+        display: none;
+    }
+    .wrapper-btn{
+        display: none;
+    }
+    .menu{
+        display: block;
+    }
+    .part1 .three {
+        margin-left: 20px;
+        width: 350px;
+        margin-top: 150px;
+    background-color: orange;
+    padding-left: 300px;
+    padding: 10px;
+    border-radius: 2px;
+    }
+    .part1 .three input{
+    padding: 2px;
+    width:200px;
+    border-radius: 4px;
+    border: none;
+}
+.part1 .three .btn4{
+    padding: 0px;
+    width: 110px;
+    border: none;
+    border-radius: 2px;
+    color: white;
+    background-color: rgb(32, 32, 80);
+}
+.part1 .two{
+    margin-left: 10px;
+    margin-top: 200px;
+  
+}
+    .part1 .two h1{
+    font-size: 30px;
+    color: white;
+}
+.part1 .three h1{
+   margin-left: 20px;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-bottom: 10px;
+    font-size: 14px;
+}
+.part2 .one h1{
+    font-size: 25px;
+    color: white;
+
+}
+.part2 .one p{
+    font-size: 12px;
+    color: white;
+
+}
+.part2 .one{
+    margin-top: 100px;
+    text-align: center;
+    color: white;
+}
+.part3 p{
+    font-size: 7px;
+}
+.part3 h4{
+    font-size: 8px;
+}
+.part3{
+    display:  flex;
+    justify-content: space-evenly;
+    margin-top: 105px;
+    text-align: center;
+gap: 10px
+;}
+    .part6 p{
+        font-size: 10px;
+    }
+    .part3 .kow{
+    background-color: rgb(139, 83, 192);
+    padding: 10px;
+    height: 100px;
+    width: 200px;
+    border-radius: 10px;
+    color: white;
+}
+.part3 .labo{
+     background-color: rgba(57, 123, 255, 0.689);
+    padding: 10px;
+    height: 100px;
+    width: 200px;
+    border-radius: 10px;
+    color: white;
+}
+.part3 .sadax{
+    background-color: rgb(208, 60, 60);
+    padding: 10px;
+    height: 100px;
+    width: 200px;
+    border-radius: 10px;
+    color: white;
+}
+.part5{
+    display:  flex;
+    justify-content: space-evenly;
+    margin-top: 45px;
+    text-align: center;
+    gap: 10px;
+}
+.part5 p{
+    font-size: 10px;
+}
+.part6 p{
+    font-size: 10px;
+}
+.part6{
+    display:  flex;
+    justify-content: space-evenly;
+    margin-top: 45px;
+    text-align: center;
+    gap: 10px;
+}
+.part5 h4{
+    font-size: 10px;
+}
+.part6 h4{
+    font-size: 10px;
+}
+footer{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 50px;
+  background-color: #111827;
+    padding: 50px ;
+    width: 100%;
+    height: 200px;
+    padding-top: 30px;
+    color: white;
+    font-size: 50px'
+    ;
+    gap: 20px
+    ;
+}
+footer p{
+    font-size: 10px;
+
+}
+footer .al{
+    font-size: 10px;
+}
+    
+}
